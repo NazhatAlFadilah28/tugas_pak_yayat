@@ -1,2 +1,57 @@
-# tugas_pak_yayat
-POS Project
+# 📚 Komikita
+
+<p align="center">
+  <b>Komikita</b> adalah platform manajemen dan membaca komik digital yang dirancang untuk memberikan pengalaman terbaik bagi pembaca maupun administrator.  
+  Aplikasi ini dilengkapi dengan sistem autentikasi, dashboard berbasis role, serta fitur bookmark untuk kemudahan akses komik favorit.
+</p>
+
+---
+
+## ✨ Fitur Utama
+
+### 🔐 Autentikasi & Keamanan
+- Registrasi akun (Daftar)
+- Login & Logout
+- Enkripsi password untuk keamanan data pengguna
+
+### 👥 Manajemen Role Pengguna
+#### 🛠️ Dashboard Admin
+- Kelola data komik (CRUD)
+- Mengelola konten komik secara penuh
+
+#### 🙋 Dashboard Member
+- Melihat komik
+- Menambahkan komik ke bookmark
+- Mengelola profil pribadi
+
+---
+
+### 📖 Manajemen Komik
+- **Create** – Menambahkan komik baru
+- **Read** – Melihat daftar dan detail komik
+- **Update** – Mengedit informasi komik
+- **Delete** – Menghapus komik
+
+---
+
+### 🔍 Pencarian Komik
+- Pencarian komik berdasarkan judul
+- Memudahkan pengguna menemukan komik dengan cepat
+
+---
+
+### 👤 Manajemen Profil
+- Mengganti foto profil
+- Mengubah password akun
+
+---
+
+### 🔖 Bookmark
+- Menyimpan komik favorit
+
+---
+
+## 📄 Dokumentasi Proyek
+📌 **Dokumentasi lengkap tersedia dalam bentuk PDF**  
+
+[projek laravel.pdf](https://github.com/user-attachments/files/24142054/projek.laravel.pdf)
